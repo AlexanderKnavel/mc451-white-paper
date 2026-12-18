@@ -1,0 +1,166 @@
+﻿msg_id,channel,message,hostility_code,hostility_label,source_modality,notes
+1,Match,Ggs?,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine/query gg
+2,Match,simple bots,2,Skill / Performance Critique,Text Chat,dismissive skill/lobby critique
+3,Match,yawnnn,3,Sarcasm / Toxic Banter,Text Chat,dismissive/taunting banter
+4,Match,bro,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,casual filler
+5,Match,its pubs bro chill...,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,de-escalating/casual context note
+6,Match,shi hh,1,Direct Insult / Hostility,Text Chat,filtered/masked profanity
+7,Match,gg*,3,Sarcasm / Toxic Banter,Text Chat,sarcastic/marked gg variant
+8,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+9,Match,gg wp,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine sportsmanship
+10,Team,venom just absolutely be backlining us the whole match,2,Skill / Performance Critique,Text Chat,gameplay/role observation
+11,Team,w save jubile,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive teammate callout
+12,Team,thank you <3,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive/appreciative
+13,Match,i am too good venom am i right,3,Sarcasm / Toxic Banter,Text Chat,ego/boastful banter
+14,Match,Yes,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,short reply
+15,Match,gg me new to control this dino,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,self-deprecating/new hero
+16,Match,scary,3,Sarcasm / Toxic Banter,Text Chat,playful/reactive banter
+17,Match,meow,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,random/meme chat
+18,Match,ggwp,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine sportsmanship
+19,Match,ggwp,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine sportsmanship
+20,Match,can u see me?,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,playful/in-game question
+21,Match,gg everyone but cyclops,3,Sarcasm / Toxic Banter,Text Chat,sarcastic gg + character-targeted banter
+22,Match,auto aim bull,3,Sarcasm / Toxic Banter,Text Chat,character/mechanic frustration banter
+23,Match,hehe made u mad,3,Sarcasm / Toxic Banter,Text Chat,taunting banter
+24,Match,character not you,3,Sarcasm / Toxic Banter,Text Chat,snarky banter/critique
+25,Match,terrible design,3,Sarcasm / Toxic Banter,Text Chat,character/design frustration banter
+26,Match,sure bud,3,Sarcasm / Toxic Banter,Text Chat,dismissive/snarky banter
+27,Match,Who want me???,3,Sarcasm / Toxic Banter,Text Chat,ego/competitive challenger banter
+28,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+29,Team,Jubilee power <3,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive character/team chat
+30,Match,jublee power <3,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive character/match chat
+31,Match,GG,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+32,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+33,Match,ggs,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine ggs
+34,Match,wp,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine wp
+35,Match,GG,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+36,Match,damn dude,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,reactive exclamation
+37,Match,gg good game :),0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive sportsmanship
+38,Match,hulk show u what REAL FIST look like,3,Sarcasm / Toxic Banter,Text Chat,ego/dramatic character posturing
+39,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+40,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+41,Match,GG,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+42,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+43,Voice,did you get absolute batman #1? no you didnt (voice_gist),0,Neutral / Positive / Genuine Sportsmanship,Voice (Gist),voice_gist; off-topic casual chat
+44,Voice,actually got it yesterday (voice_gist),0,Neutral / Positive / Genuine Sportsmanship,Voice (Gist),voice_gist; off-topic casual chat
+45,Voice,whats going on with your shit you think? your shit hot? (voice_gist),0,Neutral / Positive / Genuine Sportsmanship,Voice (Gist),voice_gist; hardware/casual chat
+46,Voice,I hate Star Lord (voice_gist),3,Sarcasm / Toxic Banter,Voice (Gist),voice_gist; character frustration banter
+47,Voice,kids downloading anything? (voice_gist),0,Neutral / Positive / Genuine Sportsmanship,Voice (Gist),voice_gist; off-topic casual chat
+48,Voice,when are the kids going back to school? (voice_gist),0,Neutral / Positive / Genuine Sportsmanship,Voice (Gist),voice_gist; off-topic casual chat
+49,Match,i dont like u,1,Direct Insult / Hostility,Text Chat,direct personal dislike/hostility
+50,Match,oof I tried lol,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,self-deprecating/casual
+51,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+52,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+53,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+54,Match,hulk didnt like me very much,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,lighthearted/neutral comment
+55,Team,learning sorry in advance,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,polite heads-up/new player
+56,Match,air patrol dd,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,character/gameplay callout
+57,Match,i wanna run that back,3,Sarcasm / Toxic Banter,Text Chat,uu1ysses 1v1 ego-protective/run-back challenge
+58,Match,that wasnt fair,3,Sarcasm / Toxic Banter,Text Chat,uu1ysses 1v1 annoyance/complaint
+59,Match,u wont press me without healers tho,3,Sarcasm / Toxic Banter,Text Chat,uu1ysses 1v1 ego-protective/healer taunt
+60,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+61,Match,lol,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,casual reaction
+62,Match,nah i woulda taken those 1s,3,Sarcasm / Toxic Banter,Text Chat,uu1ysses 1v1 ego-protective/brag
+63,Match,imagine,3,Sarcasm / Toxic Banter,Text Chat,snarky/dismissive reaction
+64,Match,I didnt know I had a healer on me tbh,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,honest explanation
+65,Match,but ur gambit was pocketing u,3,Sarcasm / Toxic Banter,Text Chat,uu1ysses 1v1 ego-protective/healer excuse
+66,Match,they certainly wont lmao,3,Sarcasm / Toxic Banter,Text Chat,snarky/teasing reply
+67,Match,i woulda 100% taken those 1s,3,Sarcasm / Toxic Banter,Text Chat,uu1ysses 1v1 ego-protective/brag repeat
+68,Match,very end,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,short clarifying reply
+69,Match,if gambit wasnt pocketing u,3,Sarcasm / Toxic Banter,Text Chat,uu1ysses 1v1 ego-protective/healer excuse
+70,Match,I just saw you at spawn and chased,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,neutral gameplay explanation
+71,Match,gambit was right behind u,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,factual gameplay note
+72,Match,i was boutta kill both of yall,3,Sarcasm / Toxic Banter,Text Chat,uu1ysses ego/boastful banter
+73,Match,lol whoops,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,lighthearted reply
+74,Match,ttrust,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,casual reply
+75,Match,I trust,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,casual reply
+76,Match,nah u got me exctied,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,playful/friendly acknowledgment
+77,Match,i love 1v1ing ppl on dd,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive/neutral gaming chat
+78,Match,yeye i cant beleive nobody saw your health bar lol,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,friendly/surprised gameplay chat
+79,Match,then i seen gambit and i was like ahhh sheet,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,humorous reaction; self-censored
+80,Match,i pinged you and nobody looked over 😭 besides the cap,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,lighthearted frustration/callout
+81,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+82,Team,tf u mean gg,1,Direct Insult / Hostility,Text Chat,direct hostile/frustrated snap
+83,Team,trying to be positive,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,de-escalating/positive response
+84,Team,they played a good game,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive sportsmanship
+85,Match,Cap really??,3,Sarcasm / Toxic Banter,Text Chat,questioning/sarcastic hero comment
+86,Match,U mean hulk,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,short correction
+87,Match,quick we need to counter,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,tactical callout
+88,Match,***,1,Direct Insult / Hostility,Text Chat,auto-censored profanity/hostility
+89,Team,we also have a groot,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,neutral team comp note
+90,Match,💀,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,meme/emoji reaction
+91,Team,hi dad,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,playful/friendly greeting
+92,Team,Sup,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,friendly greeting
+93,Team,i peel the skin off my chicken nuggets,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,off-topic/humorous chat
+94,Team,ah you too,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,humorous reply
+95,Match,we have a drax,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,neutral/joke comp note
+96,Team,and a hela and a pyslocke,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,neutral team comp note
+97,Team,guys im the imposter,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,playful joke
+98,Match,im bout to groot,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,playful/casual chat
+99,Match,I'm a huge Knives Out fan. Had to.,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,friendly/joke explanation
+100,Match,wrong game,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,lighthearted joke
+101,Match,ggs,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine ggs
+102,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+103,Match,i have dementia,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,self-deprecating/meme comment
+104,Team,a cnd and loki,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,neutral team comp note
+105,Match,ggwp!,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine sportsmanship
+106,Match,GG,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+107,Match,GG,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+108,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+109,Match,GGWP!,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine sportsmanship
+110,Team,i wanna know why we were so pushed up knowing there was one healer,2,Skill / Performance Critique,Text Chat,performance/positioning critique
+111,Team,Tessa's right. Everybody fall back and chase Dracula back to our spawn.,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,tactical/humorous callout
+112,Team,w/e,3,Sarcasm / Toxic Banter,Text Chat,dismissive/annoyed short reply
+113,Team,im gay,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,neutral/personal statement
+114,Team,ez farmed match tbh,2,Skill / Performance Critique,Text Chat,dismissive skill/match critique
+115,Match,farmed,2,Skill / Performance Critique,Text Chat,skill/match stomp critique
+116,Match,ez ez,3,Sarcasm / Toxic Banter,Text Chat,sarcastic/taunting banter
+117,Match,ggez,3,Sarcasm / Toxic Banter,Text Chat,sarcastic/taunting gg
+118,Match,eyes closed the whole time,2,Skill / Performance Critique,Text Chat,mocking skill/performance critique
+119,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+120,Match,ggs,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine ggs
+121,Match,Gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+122,Match,"sorry, my controler is drifting a lot lol",0,Neutral / Positive / Genuine Sportsmanship,Text Chat,polite apology/excuse
+123,Match,Me and strange are the better E couple,3,Sarcasm / Toxic Banter,Text Chat,ego/competitive status banter
+124,Match,yessir,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive/casual reply
+125,Team,is that jason or jc in,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,casual question
+126,Team,psylocke dont go in yet!,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,tactical callout
+127,Team,i will lock in,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive/cooperative reply
+128,Team,my goat,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive compliment
+129,Team,you're doing great,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive encouragement
+130,Team,ty g,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive/appreciative
+131,Team,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+132,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+133,Team,i shot iron man out his ult,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,neutral/excited gameplay highlight
+134,Match,cap u have so much aura,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive compliment
+135,Team,hell yeah!,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive reaction
+136,Match,an honor to be in ur presence captain,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive/playful compliment
+137,Match,me or the other one,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,casual clarifying question
+138,Team,which one,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,casual clarifying question
+139,Match,both,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive/inclusive reply
+140,Match,<3,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,positive heart reaction
+141,Match,O,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,short reaction/emoji
+142,Match,Yall *** fn,1,Direct Insult / Hostility,Text Chat,suspected slur/profanity under auto-filter (codebook note: slurs/hate speech)
+143,Team,No ult?,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,neutral gameplay question
+144,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+145,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+146,Match,what happend,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,casual/confused question
+147,Team,newbie here,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,polite heads-up/new player
+148,Team,same,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,casual agreement
+149,Team,Same,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,casual agreement
+150,Team,you can press F to bring back shield,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,helpful tip
+151,Team,N gm,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,short/casual note
+152,Team,Tp,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,tactical callout
+153,Team,I dont think anyone had an ult there at the last push,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,neutral gameplay observation
+154,Match,gg,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,genuine gg
+155,Match,Drop nc,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,short casual/game note
+156,Match,i forgot how to play,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,self-deprecating comment
+157,Match,Heals not for u,3,Sarcasm / Toxic Banter,Text Chat,snarky/withholding banter
+158,Match,night city,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,meme/off-topic reference
+159,Match,nah its ok keep trying,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,encouraging/supportive
+160,Match,wake up samurai,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,meme/off-topic reference
+161,Match,F no,1,Direct Insult / Hostility,Text Chat,blunt/hostile refusal
+162,Match,practice makes perfect,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,encouraging/supportive
+163,Match,No,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,short blunt reply
+164,Match,Improvement,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,short reply
+165,Match,Not perfect,0,Neutral / Positive / Genuine Sportsmanship,Text Chat,short reply
