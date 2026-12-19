@@ -1,0 +1,26 @@
+# Appendix A: Coding Scheme {.unnumbered}
+
+All *Marvel Rivals* communication entries ($N = 165$) were coded at the message/utterance level using two primary variables: **Communication Channel** and **Hostility Category**.
+
+## Variable 1: Communication Channel
+
+| Value | Label | Operational Definition |
+| :--- | :--- | :--- |
+| 1 | Match | Text chat visible to all players in the lobby (both teams). |
+| 2 | Team | Text chat visible only to the sender's team. |
+| 3 | Voice | Spoken communication captured via in-game voice chat. |
+
+## Variable 2: Hostility Category
+
+| Code | Label | Operational Definition | Example from Dataset |
+| :--- | :--- | :--- | :--- |
+| 0 | Neutral / Positive / Genuine Sportsmanship | Standard callouts, strategy, encouragement, "gg," or non-hostile banter with no derogatory intent. | *"gg"* |
+| 1 | Direct Insult / Hostility | Explicit profanity directed at a player, name-calling, slurs, harassment, or overt threats. | *"tf u mean gg"* |
+| 2 | Skill / Performance Critique | Feedback or blame targeting gameplay, hero choice, or stats without direct name-calling or slurs. | *"eyes closed the whole time"* |
+| 3 | Sarcasm / Toxic Banter | Passive-aggressive remarks, mocking tone, backhanded compliments, or ambiguous trash talk. | *"i am too good venom am i right"* |
+
+## Tie-Breaking & Boundary Rules
+
+- **Single-coder rule:** Each entry received exactly one primary hostility code based on its most severe element (e.g., a critique that includes a direct insult is coded as `1`).
+- **Code 0 vs. Code 3 boundary:** Code playful remarks, memes, or lighthearted teasing as `0` (*Neutral / Positive / Genuine Sportsmanship*) when they are self-directed, clearly reciprocated, or unconnected to another player's mistake or match loss. Code a line as `3` (*Sarcasm / Toxic Banter*) when humor is used asymmetrically—to mock, taunt, condescend to, or subtly put down a specific player or opposing team, especially following a death, lost fight, or end-of-match screen.
+- **Context dependence:** Where tone was ambiguous, surrounding chat lines and match state (win/loss, team fight) were used to interpret intent.

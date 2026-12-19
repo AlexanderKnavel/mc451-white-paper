@@ -1,0 +1,37 @@
+# Introduction
+
+## The Question
+
+How are hostile and non-hostile messages distributed across *Marvel Rivals* communication, and does hostility differ across communication channels? Ranked competitive shooters compress high-stakes coordination, hero selection, and post-match rivalry into brief exchanges, making them practical sites for examining how players negotiate conflict—and where everyday friction stops short of overt abuse. Rather than claiming causal effects of voice-channel toggles, this study documents observable patterns in a captured sample of 165 messages (approximately 22 to 23 matches) across Match, Team, and Voice contexts.
+
+## What Earlier Studies Found
+
+Research on online multiplayer communication generally treats harassment, competitive trash talk, and routine coordination as overlapping features of match play, though much of the public conversation relies on broad platform reports or self-surveys rather than direct in-match transcripts. Prior studies fill parts of that gap by linking toxicity to both structural pressure and individual differences across competitive titles.
+
+### Team Performance and Match Stress
+
+In team-based games such as *Marvel Rivals*, individual players rely on their teammates to work together to achieve a win. When toxic behavior occurs, it can influence how individuals perform and interact with their teammates. Research suggests that toxic behavior can negatively affect both individual and team performance (Monge & O’Brien, 2022). However, toxicity can also be influenced by poor player performance and stress (Neto et al., 2017). These factors may contribute to frustration, causing players to direct negative behavior toward their teammates. This can potentially create a cycle in which poor performance leads to toxic interactions, which further negatively affect team performance.
+
+### Psychological and Identity Mechanisms
+
+Theoretical work on online behavior helps explain how the structure of multiplayer games lowers social inhibitions. Drawing on Online Disinhibition Effect theory, Liu and Agur (2022) interviewed players of the competitive mobile game *Honor of Kings* to trace how both verbal and behavioral toxicity emerge and evolve in-game, identifying six major player motivations alongside three theoretical explanations for how gaming environments facilitate hostile conduct. These mechanisms align with the dynamics of anonymous, match-based shooters such as *Marvel Rivals*: because players rarely know their teammates outside the lobby and interactions are brief, the social friction that normally restrains face-to-face frustration is weakened, making it easier for match stress to spill over into sarcastic banter or blunt critique.
+
+Individual personality traits further clarify why some users escalate online conflict under the cover of anonymity. In a cross-sectional study ($N = 149$), Rohmann et al. (2024) found that aggression and trolling behavior were positively associated and that vulnerable narcissism—rather than grandiose narcissism once vulnerable narcissism was controlled—remained positively linked to both aggression and trolling. Importantly, high self-esteem weakened the correlation between narcissism and trolling, neutralizing its unfavorable impact. Because the present *Marvel Rivals* dataset coded publicly visible chat messages rather than surveying players' personality profiles, it cannot determine whether individual senders scored high in vulnerable narcissism. Even so, this framework helps explain why players may rely on teasing or posturing to protect their own status after a poor play.
+
+Hostility in competitive gaming also extends beyond individual match frustration into broader identity-driven dynamics. Research on esports online spectatorship demonstrates that passionate engagement and collective narcissism play distinct roles in driving darker, more defensive forms of fan and community interaction, with passion mediating and collective narcissism moderating negative outcomes (Qian et al., 2024). Although the present study examined in-match player chat rather than spectator feeds, the same competitive investment and in-group defensiveness help contextualize why hero-shooter lobbies can turn tense when teammates disagree over performance, hero choices, or match outcomes.
+
+The literature states that young gamers who spent more time playing competitive videogames were more likely to experience toxic behaviors from others (Zsila et al., 2022). In the context of *Marvel Rivals*, where competitive matches concentrate high-frequency interactions into brief lobbies, examining how hostility actually appears in match transcripts helps test whether those broader exposure risks show up as overt abuse or lower-grade friction.
+
+### Game Design and Structural Factors
+
+While much of the toxicity literature focuses on individual psychology or community culture, game design itself plays a meaningful role in shaping player friction. Through qualitative interviews, Zhang et al. (2024) identified four game design elements that players perceive as contributing to the emergence of toxicity: team interdependency, fairness, interaction design, and privacy. These structural factors map directly onto *Marvel Rivals*, where heavy team interdependency means a single teammate's mistake can jeopardize the entire squad's objective, creating conditions that unintentionally trigger toxic intentions and expose players to blame. Addressing toxicity in team-based games therefore requires not only moderating individual chat messages, but also designing matchmaking, feedback, and interaction systems that reduce unnecessary friction.
+
+## The Theory
+
+Social exchange theory frames interpersonal exchanges around perceived costs and rewards, motivating a coding scheme that separates neutral/sportsmanship messages from performance critiques, banter, and direct hostility. Deindividuation theory suggests that reduced social presence and anonymity can weaken self-monitoring and normative restraint; in the context of this study, that logic leads me to expect that most messages will remain non-hostile or benignly competitive, while channel boundaries—especially public Match chat versus Team chat and Voice—will show distinct distributions of banter and friction.
+
+## Research Questions and Hypotheses
+
+RQ1: Which hostility categories—neutral/positive/genuine sportsmanship, sarcasm/toxic banter, skill/performance critique, or direct insult/hostility—appear most often in *Marvel Rivals* match communications?
+
+H1: Communication channels (Match, Team, and Voice) will differ in their distribution of hostility codes, with overt hostility remaining a minority of the overall sample.

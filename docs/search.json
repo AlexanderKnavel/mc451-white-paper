@@ -1,0 +1,276 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Measuring Toxicity in Marvel Rivals",
+    "section": "",
+    "text": "Abstract\nThis study examines how hostile and non-hostile messages are distributed across Marvel Rivals communication and whether hostility differs across communication channels. Drawing on a convenience sample of 165 coded in-game messages (approximately 22 to 23 PC matches) collected between November 24 and December 15, 2026 across Match, Team, and Voice contexts, messages were classified by a single coder into four categories: Neutral / Positive / Genuine Sportsmanship, Sarcasm / Toxic Banter, Skill / Performance Critique, and Direct Insult / Hostility. Most messages were non-hostile (75.2%, \\(n = 124\\)), followed by Sarcasm / Toxic Banter (17.6%, \\(n = 29\\)), Skill / Performance Critique (3.6%, \\(n = 6\\)), and Direct Insult / Hostility (3.6%, \\(n = 6\\)). A Pearson chi-square test with simulated p-values (5,000 replicates) showed no statistically significant association between channel and hostility code (\\(\\chi^2 = 10.6\\), simulated \\(p = 0.0942\\), Cramér’s \\(V = 0.18\\)). Qualitative review highlighted ambiguous banter, role-focused performance friction, and public posturing (“ego”) rather than overt slurs, while sparse Voice captures (\\(n = 6\\)) and the single-coder design limit strong causal or modality claims.",
+    "crumbs": [
+      "Abstract"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html",
+    "href": "01-introduction.html",
+    "title": "1  Introduction",
+    "section": "",
+    "text": "1.1 The Question\nHow are hostile and non-hostile messages distributed across Marvel Rivals communication, and does hostility differ across communication channels? Ranked competitive shooters compress high-stakes coordination, hero selection, and post-match rivalry into brief exchanges, making them practical sites for examining how players negotiate conflict—and where everyday friction stops short of overt abuse. Rather than claiming causal effects of voice-channel toggles, this study documents observable patterns in a captured sample of 165 messages (approximately 22 to 23 matches) across Match, Team, and Voice contexts.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#what-earlier-studies-found",
+    "href": "01-introduction.html#what-earlier-studies-found",
+    "title": "1  Introduction",
+    "section": "1.2 What Earlier Studies Found",
+    "text": "1.2 What Earlier Studies Found\nResearch on online multiplayer communication generally treats harassment, competitive trash talk, and routine coordination as overlapping features of match play, though much of the public conversation relies on broad platform reports or self-surveys rather than direct in-match transcripts. Prior studies fill parts of that gap by linking toxicity to both structural pressure and individual differences across competitive titles.\n\n1.2.1 Team Performance and Match Stress\nIn team-based games such as Marvel Rivals, individual players rely on their teammates to work together to achieve a win. When toxic behavior occurs, it can influence how individuals perform and interact with their teammates. Research suggests that toxic behavior can negatively affect both individual and team performance (Monge & O’Brien, 2022). However, toxicity can also be influenced by poor player performance and stress (Neto et al., 2017). These factors may contribute to frustration, causing players to direct negative behavior toward their teammates. This can potentially create a cycle in which poor performance leads to toxic interactions, which further negatively affect team performance.\n\n\n1.2.2 Psychological and Identity Mechanisms\nTheoretical work on online behavior helps explain how the structure of multiplayer games lowers social inhibitions. Drawing on Online Disinhibition Effect theory, Liu and Agur (2022) interviewed players of the competitive mobile game Honor of Kings to trace how both verbal and behavioral toxicity emerge and evolve in-game, identifying six major player motivations alongside three theoretical explanations for how gaming environments facilitate hostile conduct. These mechanisms align with the dynamics of anonymous, match-based shooters such as Marvel Rivals: because players rarely know their teammates outside the lobby and interactions are brief, the social friction that normally restrains face-to-face frustration is weakened, making it easier for match stress to spill over into sarcastic banter or blunt critique.\nIndividual personality traits further clarify why some users escalate online conflict under the cover of anonymity. In a cross-sectional study (\\(N = 149\\)), Rohmann et al. (2024) found that aggression and trolling behavior were positively associated and that vulnerable narcissism—rather than grandiose narcissism once vulnerable narcissism was controlled—remained positively linked to both aggression and trolling. Importantly, high self-esteem weakened the correlation between narcissism and trolling, neutralizing its unfavorable impact. Because the present Marvel Rivals dataset coded publicly visible chat messages rather than surveying players’ personality profiles, it cannot determine whether individual senders scored high in vulnerable narcissism. Even so, this framework helps explain why players may rely on teasing or posturing to protect their own status after a poor play.\nHostility in competitive gaming also extends beyond individual match frustration into broader identity-driven dynamics. Research on esports online spectatorship demonstrates that passionate engagement and collective narcissism play distinct roles in driving darker, more defensive forms of fan and community interaction, with passion mediating and collective narcissism moderating negative outcomes (Qian et al., 2024). Although the present study examined in-match player chat rather than spectator feeds, the same competitive investment and in-group defensiveness help contextualize why hero-shooter lobbies can turn tense when teammates disagree over performance, hero choices, or match outcomes.\nThe literature states that young gamers who spent more time playing competitive videogames were more likely to experience toxic behaviors from others (Zsila et al., 2022). In the context of Marvel Rivals, where competitive matches concentrate high-frequency interactions into brief lobbies, examining how hostility actually appears in match transcripts helps test whether those broader exposure risks show up as overt abuse or lower-grade friction.\n\n\n1.2.3 Game Design and Structural Factors\nWhile much of the toxicity literature focuses on individual psychology or community culture, game design itself plays a meaningful role in shaping player friction. Through qualitative interviews, Zhang et al. (2024) identified four game design elements that players perceive as contributing to the emergence of toxicity: team interdependency, fairness, interaction design, and privacy. These structural factors map directly onto Marvel Rivals, where heavy team interdependency means a single teammate’s mistake can jeopardize the entire squad’s objective, creating conditions that unintentionally trigger toxic intentions and expose players to blame. Addressing toxicity in team-based games therefore requires not only moderating individual chat messages, but also designing matchmaking, feedback, and interaction systems that reduce unnecessary friction.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#the-theory",
+    "href": "01-introduction.html#the-theory",
+    "title": "1  Introduction",
+    "section": "1.3 The Theory",
+    "text": "1.3 The Theory\nSocial exchange theory frames interpersonal exchanges around perceived costs and rewards, motivating a coding scheme that separates neutral/sportsmanship messages from performance critiques, banter, and direct hostility. Deindividuation theory suggests that reduced social presence and anonymity can weaken self-monitoring and normative restraint; in the context of this study, that logic leads me to expect that most messages will remain non-hostile or benignly competitive, while channel boundaries—especially public Match chat versus Team chat and Voice—will show distinct distributions of banter and friction.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#research-questions-and-hypotheses",
+    "href": "01-introduction.html#research-questions-and-hypotheses",
+    "title": "1  Introduction",
+    "section": "1.4 Research Questions and Hypotheses",
+    "text": "1.4 Research Questions and Hypotheses\nRQ1: Which hostility categories—neutral/positive/genuine sportsmanship, sarcasm/toxic banter, skill/performance critique, or direct insult/hostility—appear most often in Marvel Rivals match communications?\nH1: Communication channels (Match, Team, and Voice) will differ in their distribution of hostility codes, with overt hostility remaining a minority of the overall sample.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html",
+    "href": "02-methods.html",
+    "title": "2  Methods",
+    "section": "",
+    "text": "2.1 Unit of Analysis\nThe unit of analysis was a single in-game communication event (one coded text chat message or voice-chat clip) captured during Marvel Rivals play, totaling 165 coded cases in the final dataset. Treating each utterance or gist-logged voice entry as its own case allowed public lobby banter, team-specific callouts, and brief spoken reactions to be compared on a common scale even when multiple lines occurred within the same round.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#data-source",
+    "href": "02-methods.html#data-source",
+    "title": "2  Methods",
+    "section": "2.2 Data Source",
+    "text": "2.2 Data Source\nData came from gameplay sessions of Marvel Rivals on PC, collected between November 24 and December 15, 2026. With instructor permission, a few friends also played and recorded match dialogue, uploading those captures to a group chat created for this research. Non-conversational items that share the chat box were excluded, such as automated pings sent by pressing a button to notify the team and custom emote pings, as these serve purely mechanical or decorative gameplay functions rather than player-authored conversation. Voice-chat entries were logged as concise gist records rather than verbatim transcripts when audio was captured, preserving the speaker’s intent and channel without overstating acoustic precision.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#sample",
+    "href": "02-methods.html#sample",
+    "title": "2  Methods",
+    "section": "2.3 Sample",
+    "text": "2.3 Sample\nThe final analytic sample consisted of 165 coded messages drawn through convenience sampling across Marvel Rivals PC gameplay sessions between November 24 and December 15, 2026, combining the researcher’s own captures with dialogue uploaded by friends to the research group chat. Because individual matches were not logged with a dedicated match ID, match boundaries were approximated by grouping screenshots uploaded immediately after each match concluded; based on these post-match upload timestamps, the 165 messages spanned approximately 22 to 23 matches. An initial pilot set of 20 messages from 3 matches was coded first to test and refine the codebook before coding the full dataset. Relying on convenience sampling and opportunistic group uploads means quiet or non-reporting lobbies—and matches where no one chose to save screenshots—are naturally underrepresented.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#the-codebook",
+    "href": "02-methods.html#the-codebook",
+    "title": "2  Methods",
+    "section": "2.4 The Codebook",
+    "text": "2.4 The Codebook\nThe codebook was developed by observing existing online-gaming toxicity and creating refined categories after conducting a pilot set of 20 messages. Key variables in the dataset included hostility_label (categorizing messages into Neutral / Positive / Genuine Sportsmanship, Sarcasm / Toxic Banter, Direct Insult / Hostility, and Skill / Performance Critique), hostility_code (measuring the level of the message on a 0–3 scale), channel (who could see a message or hear someone’s voice activity), and source_modality (indicating whether the message occurred in voice chat or text chat). Multi-element messages were assigned a single primary code using the most severe applicable category, and borderline banter was evaluated against surrounding match context. The full codebook is in Appendix A.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#cases-that-did-not-fit",
+    "href": "02-methods.html#cases-that-did-not-fit",
+    "title": "2  Methods",
+    "section": "2.5 Cases That Did Not Fit",
+    "text": "2.5 Cases That Did Not Fit\nNo messages failed to fit into the coding scheme; every captured communication event was assigned to one of the four defined hostility categories. Non-conversational items such as button pings and emotes were excluded prior to coding, and although ego-related remarks were noted in some qualitative memos during review, they did not alter category placement, hostility_code assignments, or the underlying analysis code. Keeping posturing and 1v1 bravado in qualitative memos avoided inflating the numeric scale for rivalry that still fell short of direct insults or targeted gameplay blame.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#preparing-the-data",
+    "href": "02-methods.html#preparing-the-data",
+    "title": "2  Methods",
+    "section": "2.6 Preparing the Data",
+    "text": "2.6 Preparing the Data\nAfter export, the raw captures were transcribed or logged, checked for missing fields, standardized for label spelling and column names, and saved as marvel-rivals-coded.csv (165 rows). Channel labels and modality tags were harmonized before analysis so the R pipeline could cross-tabulate channel against hostility_code without duplicate factor levels or silent NA drops.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#reliability",
+    "href": "02-methods.html#reliability",
+    "title": "2  Methods",
+    "section": "2.7 Reliability",
+    "text": "2.7 Reliability\nIntra-coder reliability was not measured with a second coding pass; the 20-message pilot was coded once to test and refine the codebook, and no re-code was completed. One person coded everything, so consistency over time was not formally verified and may reflect single-coder drift or bias—particularly along the boundary between benign sportsmanship, dry sarcasm, and performance critique.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html",
+    "href": "03-results.html",
+    "title": "3  Results",
+    "section": "",
+    "text": "3.1 Descriptive Statistics\nAcross the 165 coded messages (approximately 22 to 23 matches), most messages were non-hostile: 124 (75.2%) were coded as Neutral / Positive / Genuine Sportsmanship (code 0), 29 (17.6%) as Sarcasm / Toxic Banter (code 3), 6 (3.6%) as Direct Insult / Hostility (code 1), and 6 (3.6%) as Skill / Performance Critique (code 2). Hostility severity was right-skewed (M = 0.64, SD = 1.17, median = 0). By channel, 120 messages (72.7%) came from Match chat, 39 (23.6%) from Team chat, and 6 (3.6%) from Voice; by source modality, 159 (96.4%) were Text Chat and 6 (3.6%) were Voice (Gist). See Table 3.1 for the label counts.\nTable 3.1: Counts of coded hostility labels across 165 Marvel Rivals messages.\n\n\n\n\n\n\nhostility_label\nn\n\n\n\n\nNeutral / Positive / Genuine Sportsmanship\n124\n\n\nSarcasm / Toxic Banter\n29\n\n\nDirect Insult / Hostility\n6\n\n\nSkill / Performance Critique\n6",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#figures",
+    "href": "03-results.html#figures",
+    "title": "3  Results",
+    "section": "3.2 Figures",
+    "text": "3.2 Figures\n\n\n\n\n\n\n\n\nFigure 3.1: Share of messages carrying each hostility code.\n\n\n\n\n\nFigure 3.1 shows that code 0 accounts for the clear majority of messages (75.2%), while code 3 is the most common non-neutral code (17.6%).\n\n\n\n\n\n\n\n\nFigure 3.2: Message counts across channel and source modality.\n\n\n\n\n\nFigure 3.2 shows that text-based Match and Team chats make up almost the entire dataset, whereas Voice messages correspond to the 6 Voice (Gist) entries.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#the-test",
+    "href": "03-results.html#the-test",
+    "title": "3  Results",
+    "section": "3.3 The Test",
+    "text": "3.3 The Test\n\n\n\n\nTable 3.2: Chi-square test of independence between channel and hostility code.\n\n\n\n\n\n\n\n\n\n\n\n\nstatistic\np_value\ncramers_v\nnote\n\n\n\n\n10.6\n0.0942\n0.18\nSimulated p-value (5,000 draws) due to sparse expected cells\n\n\n\n\n\n\n\n\nA Pearson chi-square test with simulated p-values (5,000 replicates, given sparse expected counts across Voice and non-zero codes) found no statistically significant association between channel and hostility code, \\(\\chi^2 = 10.6\\), simulated \\(p = 0.0942\\), Cramér’s \\(V = 0.18\\) (Table 3.2).",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#qualitative-themes",
+    "href": "03-results.html#qualitative-themes",
+    "title": "3  Results",
+    "section": "3.4 Qualitative Themes",
+    "text": "3.4 Qualitative Themes\nTheme 1: Ambiguous Sarcasm and Competitive Banter Most non-neutral messages leaned toward dry irony, mock praise, or post-fight quips rather than overt slurs. In practice, that ambiguity creates a gray zone where rivalry and toxicity overlap, especially in public chat where tone cues are stripped away. For example, “gg everyone but cyclops” (Match, code 3) repurposes a standard sportsmanship sign-off into targeted banter, whereas “gg good game :)” (Match, code 0) reflects genuine goodwill.\nTheme 2: Role Blame and Performance Friction When rounds turned unfavorable, frustration typically focused on team positioning, roles, or match flow rather than personal identity attacks. Teammate critiques in Team chat—such as \"i wanna know why we were so pushed up knowing there was one healer\" (Team, code 2) and \"venom just absolutely be backlining us the whole match\" (Team, code 2)—framed annoyance around mechanics and strategy. In public Match chat, similar performance critiques turned more dismissive, such as \"eyes closed the whole time\" (Match, code 2).\nTheme 3: Public Posturing and Ego Dynamics One recurrent contextual pattern in the coding memos was “ego”—posturing around individual skill and 1v1 matchups in public Match chat rather than quiet coordination. One extended Match exchange included repeated ego-protective challenges and excuses, such as \"u wont press me without healers tho\" and \"i woulda 100% taken those 1s\" (Match, code 3), alongside lighter boastful lines like \"hulk show u what REAL FIST look like\" (Match, code 3). Treating ego as qualitative memo context rather than an extra numeric code kept the hostility scale parsimonious while explaining why bursts of banter clustered in Match chat.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html",
+    "href": "04-discussion.html",
+    "title": "4  Discussion",
+    "section": "",
+    "text": "4.1 Answering the Question\nIn-game communication in Marvel Rivals is predominantly non-hostile or benignly competitive, and its distribution does not differ significantly across communication channels (\\(\\chi^2 = 10.6\\), simulated \\(p = 0.0942\\), Cramér’s \\(V = 0.18\\)). Social exchange and deindividuation logic loosely fit the descriptive direction—public Match chat carried the most posturing and sarcastic banter, while Team chat leaned more toward role blame—but the observed counts do not support a strong channel effect or any causal claim about voice-channel toggles.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#significance-and-size",
+    "href": "04-discussion.html#significance-and-size",
+    "title": "4  Discussion",
+    "section": "4.2 Significance and Size",
+    "text": "4.2 Significance and Size\nThe Pearson chi-square test with simulated p-values (5,000 replicates) was not statistically significant at \\(\\alpha = 0.05\\) (\\(\\chi^2 = 10.6\\), simulated \\(p = 0.0942\\)). Even if it had been, Cramér’s \\(V = 0.18\\) reflects a small-to-moderate association at best, and sparse cells (\\(n = 6\\) each for direct insult/hostility, performance critique, and voice entries) keep the inference cautious. In practical terms, the standout pattern is distributional: Sarcasm / Toxic Banter (\\(n = 29\\), 17.6%) appeared far more often than overt Direct Insult / Hostility (\\(n = 6\\), 3.6%).",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#connections-to-prior-research",
+    "href": "04-discussion.html#connections-to-prior-research",
+    "title": "4  Discussion",
+    "section": "4.3 Connections to Prior Research",
+    "text": "4.3 Connections to Prior Research\nPlacing these observed chat patterns alongside prior research helps clarify why low-grade friction persists, how players manage it, and where automated moderation falls short.\n\n4.3.1 Normalization and Borderline Hostility\nUnderstanding why low-grade hostility persists in competitive play requires examining how players interpret and tolerate borderline interactions. Research on the normalization of toxicity indicates that players who report higher tendencies toward conduct reconstrual, distorting consequences, dehumanization, and toxic online disinhibition perceive online game interactions as less toxic (Beres et al., 2021). Thematic analysis of willingness to report further shows that players frequently abstain from reporting toxic content because they treat it as acceptable, typical of games, mere banter, or not their concern—attitudes that reinforce a cyclical normalization of toxicity (Beres et al., 2021). In the present Marvel Rivals sample, direct insults were rare (3.6%, \\(n = 6\\)), whereas sarcasm and toxic banter accounted for 17.6% (\\(n = 29\\)) of all coded messages. Because players often dismiss banter as harmless, encouraging consistent reporting of repeat hostile teasing may help interrupt that normalization cycle before ambiguous trash talk becomes the default baseline.\n\n\n4.3.2 Psychological Impact and Coping\nPlayers who are frequently exposed to toxic behavior in online games may experience rumination, which involves repeatedly thinking about negative experiences. Research suggests that players who are less exposed to these negative behaviors tend to ruminate less and develop more adaptive responses to toxicity. They also demonstrate fewer maladaptive reactions to toxic interactions (Zsila et al., 2026). Games like Marvel Rivals, which can have toxic player interactions, may expose players to these negative experiences and potentially affect their psychological well-being.\nBeyond moderation and reporting, players rely on personal and interface-level strategies to manage disruptive behavior during matches. Frommel and Mandryk (2024) developed a framework of game-based coping strategies and surveyed players (\\(n = 85\\)) on how they respond to toxicity, noting that game designers and researchers still lack clear guidance on how to support effective coping directly inside games. In a fast-paced hero shooter like Marvel Rivals, where 75.2% (\\(n = 124\\)) of coded exchanges were non-hostile yet friction still surfaced in the remaining quarter of messages, pairing reactive reporting systems with accessible in-game coping tools—such as streamlined mute controls, communication filters, and clear feedback options—can help players mitigate the harm caused by negative interactions without leaving the match.\n\n\n4.3.3 Automated Detection and Scale\nThe challenge of tracking subtle hostility in live lobbies is underscored by recent computational research on multiplayer chat. Analyzing eight months of chat data from two Ubisoft titles, Yang et al. (2024) leveraged small language models to detect toxic and harmful speech, achieving an average precision of 0.95 while mapping broader patterns and trends in player toxicity. Paired with the present study’s manual coding—which produced a non-significant channel difference (\\(\\chi^2 = 10.6\\), \\(p = 0.0942\\), \\(V = 0.18\\)) across 165 Marvel Rivals messages—these findings highlight the value of combining human contextual coding with scalable automated tools. Automated systems can monitor high-volume lobbies continuously, while qualitative human review remains essential for distinguishing benign competitive banter from harmful harassment.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#limits",
+    "href": "04-discussion.html#limits",
+    "title": "4  Discussion",
+    "section": "4.4 Limits",
+    "text": "4.4 Limits\n\nSingle-coder design: One coder classified all 165 messages, so borderline calls—especially separating dry banter from hostility or dismissive critique—reflect a single reading.\nSecond-coder counterfactual: A second coder would have tested edge cases where hero context, match state, or punctuation shifted tone, providing formal intercoder agreement checks before locking counts.\nFinding most at risk without a second coder: The Sarcasm / Toxic Banter share (and the code 0 vs. code 3 boundary) is most vulnerable, since small shifts on ambiguous lines can move a 29-case category.\nModality and sample skew: Text captures dominated the dataset (96.4% across Match and Team) with only 6 Voice entries, limiting what can be said about spoken toxicity.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#conclusion",
+    "href": "04-discussion.html#conclusion",
+    "title": "4  Discussion",
+    "section": "4.5 Conclusion",
+    "text": "4.5 Conclusion\nThe results of this study demonstrate that toxic behavior exists in online multiplayer games such as Marvel Rivals. Although completely eliminating toxicity may not be possible, there may be ways to minimize its occurrence and impact on players. Canossa et al. (2021) found that toxic players could be distinguished from other players by analyzing their in-game behaviors. Their research demonstrated that machine-learning models could identify toxic behavior with a high degree of accuracy. With the continued development of artificial intelligence (AI), similar techniques could potentially be used to recognize and flag toxic behavior in online games. However, further research is needed to determine the most effective detection methods and how they can be implemented responsibly. Since toxic interactions can negatively affect players’ gaming experiences and psychological well-being, finding ways to identify and reduce these behaviors is important for creating healthier online gaming environments.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "05-reflection.html",
+    "href": "05-reflection.html",
+    "title": "Reflection",
+    "section": "",
+    "text": "Reflection\nWorking on this project pushed me to connect hands-on empirical data collection—capturing Marvel Rivals match screenshots and voice clips, building a consistent coding scheme, and running a chi-square test across Match, Team, and Voice channels—with twelve peer-reviewed studies on online gaming toxicity. Pairing my own dataset with existing scholarship fundamentally shaped how I interpreted the patterns in front of me.\nRather than treating the non-significant channel difference (\\(\\chi^2 = 10.6\\), simulated \\(p = 0.0942\\), Cramér’s \\(V = 0.18\\)) and the 75.2% non-hostile baseline as simple, surface-level results, the literature provided a framework to explain why those patterns looked the way they did. Seeing that sarcastic banter (\\(n = 29\\), 17.6%) appeared far more often than overt insults (\\(n = 6\\), 3.6%) took on new meaning alongside Beres et al.’s (2021) work on the normalization of toxicity and Liu and Agur’s (2022) application of online disinhibition theory. Similarly, pairing my manual coding limits with studies on automated detection (Canossa et al., 2021; Yang et al., 2024), game design factors (Zhang et al., 2024), and player coping (Frommel & Mandryk, 2024) helped bridge the gap between a single-coder undergraduate dataset and the broader conversation around moderating competitive multiplayer spaces.\nPractically, balancing both the data and the literature forced me to tighten the structure and discipline of my writing. I learned to separate what belongs in an introduction versus a discussion, verify publication metadata, and make sure every single citation in the reference list actually did work in the body text. The result feels like a complete IMRaD white paper rather than just a standalone data summary—and it leaves a clear blueprint for what I would do differently next time, especially recruiting a second coder to test those ambiguous banter boundaries and capturing more balanced voice-chat data.",
+    "crumbs": [
+      "Reflection"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Beres, N. A., Frommel, J., Reid, E., Mandryk, R. L., & Klarkowski, M. (2021). Don’t you know that you’re toxic: Normalization of toxicity in online gaming. Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems, 1–15. https://doi.org/10.1145/3411764.3445157\nCanossa, A., Salimov, D., Azadvar, A., Harteveld, C., & Yannakakis, G. (2021). For honor, for toxicity: Detecting toxic behavior through gameplay. Proceedings of the ACM on Human-Computer Interaction, 5(CHI PLAY), Article 286. https://doi.org/10.1145/3474680\nFrommel, J., & Mandryk, R. L. (2024). Toxicity in online games: The prevalence and efficacy of coping strategies. Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems, Article 959, 1–12. https://doi.org/10.1145/3613904.3642523\nLiu, Y., & Agur, C. (2022). “After all, they don’t know me”: Exploring the psychological mechanisms of toxic behavior in online games. Games and Culture, 18(5). https://doi.org/10.1177/15554120221115397\nMonge, C. K., & O’Brien, T. C. (2022). Effects of individual toxic behavior on team performance in League of Legends. Media Psychology, 25(1), 82–105. https://doi.org/10.1080/15213269.2020.1868322\nNeto, J. A., Yokoyama, K. M., & Becker, K. (2017, August). Studying toxic behavior influence and player chat in an online video game. In Proceedings of the International Conference on Web Intelligence (pp. 26–33). https://doi.org/10.1145/3106426.3106452\nQian, T. Y., Sonkeng, K., & Luo, L. (2024). Exploring the dark side of esports online spectatorship: Passion as a mediator and collective narcissism as a moderator. Communication and Sport, 12(3), 419–442. https://doi.org/10.1177/21674795231164305\nRohmann, E., Marie Winkler, S., Ozimek, P., & Bierhoff, H.-W. (2024). Are narcissists trolls? A cross-sectional study about aggression, trolling behavior, narcissism, and the moderating role of self-esteem. Telematics and Informatics, 90, Article 102122. https://doi.org/10.1016/j.tele.2024.102122\nYang, Z., Grenon-Godbout, N., & Rabbany, R. (2024). Game on, hate off: A study of toxicity in online multiplayer environments. ACM Games: Research and Practice, 2(2), Article 14, 1–13. https://doi.org/10.1145/3675805\nZhang, Z., Moradzadeh, S., Woan, A., & Kou, Y. (2024). Toxicity by game design: How players perceive the influence of game design on toxicity. Proceedings of the ACM on Human-Computer Interaction, 8(CHI PLAY), Article 345, 1–31. https://doi.org/10.1145/3677110\nZsila, Á., Orosz, G., & Demetrovics, Z. (2026). Reducing toxic behaviors in the gaming community: A social-psychological intervention with lasting effects. Computers in Human Behavior, 176, Article 108827. https://doi.org/10.1016/j.chb.2025.108827\nZsila, Á., Shabahang, R., Aruguete, M. S., & Orosz, G. (2022). Toxic behaviors in online multiplayer games: Prevalence, perception, risk factors of victimization, and psychological consequences. Aggressive Behavior, 48(3), 356–364. https://doi.org/10.1002/ab.22023",
+    "crumbs": [
+      "References"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html",
+    "href": "appendix-codebook.html",
+    "title": "Appendix A: Coding Scheme",
+    "section": "",
+    "text": "Variable 1: Communication Channel\nAll Marvel Rivals communication entries (\\(N = 165\\)) were coded at the message/utterance level using two primary variables: Communication Channel and Hostility Category.",
+    "crumbs": [
+      "Appendices",
+      "Appendix A: Coding Scheme"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#variable-1-communication-channel",
+    "href": "appendix-codebook.html#variable-1-communication-channel",
+    "title": "Appendix A: Coding Scheme",
+    "section": "",
+    "text": "Value\nLabel\nOperational Definition\n\n\n\n\n1\nMatch\nText chat visible to all players in the lobby (both teams).\n\n\n2\nTeam\nText chat visible only to the sender’s team.\n\n\n3\nVoice\nSpoken communication captured via in-game voice chat.",
+    "crumbs": [
+      "Appendices",
+      "Appendix A: Coding Scheme"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#variable-2-hostility-category",
+    "href": "appendix-codebook.html#variable-2-hostility-category",
+    "title": "Appendix A: Coding Scheme",
+    "section": "Variable 2: Hostility Category",
+    "text": "Variable 2: Hostility Category\n\n\n\n\n\n\n\n\n\nCode\nLabel\nOperational Definition\nExample from Dataset\n\n\n\n\n0\nNeutral / Positive / Genuine Sportsmanship\nStandard callouts, strategy, encouragement, “gg,” or non-hostile banter with no derogatory intent.\n“gg”\n\n\n1\nDirect Insult / Hostility\nExplicit profanity directed at a player, name-calling, slurs, harassment, or overt threats.\n“tf u mean gg”\n\n\n2\nSkill / Performance Critique\nFeedback or blame targeting gameplay, hero choice, or stats without direct name-calling or slurs.\n“eyes closed the whole time”\n\n\n3\nSarcasm / Toxic Banter\nPassive-aggressive remarks, mocking tone, backhanded compliments, or ambiguous trash talk.\n“i am too good venom am i right”",
+    "crumbs": [
+      "Appendices",
+      "Appendix A: Coding Scheme"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#tie-breaking-boundary-rules",
+    "href": "appendix-codebook.html#tie-breaking-boundary-rules",
+    "title": "Appendix A: Coding Scheme",
+    "section": "Tie-Breaking & Boundary Rules",
+    "text": "Tie-Breaking & Boundary Rules\n\nSingle-coder rule: Each entry received exactly one primary hostility code based on its most severe element (e.g., a critique that includes a direct insult is coded as 1).\nCode 0 vs. Code 3 boundary: Code playful remarks, memes, or lighthearted teasing as 0 (Neutral / Positive / Genuine Sportsmanship) when they are self-directed, clearly reciprocated, or unconnected to another player’s mistake or match loss. Code a line as 3 (Sarcasm / Toxic Banter) when humor is used asymmetrically—to mock, taunt, condescend to, or subtly put down a specific player or opposing team, especially following a death, lost fight, or end-of-match screen.\nContext dependence: Where tone was ambiguous, surrounding chat lines and match state (win/loss, team fight) were used to interpret intent.",
+    "crumbs": [
+      "Appendices",
+      "Appendix A: Coding Scheme"
+    ]
+  }
+]

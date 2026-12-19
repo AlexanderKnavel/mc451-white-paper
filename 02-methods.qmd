@@ -1,0 +1,29 @@
+# Methods
+
+## Unit of Analysis
+
+The unit of analysis was a single in-game communication event (one coded text chat message or voice-chat clip) captured during *Marvel Rivals* play, totaling 165 coded cases in the final dataset. Treating each utterance or gist-logged voice entry as its own case allowed public lobby banter, team-specific callouts, and brief spoken reactions to be compared on a common scale even when multiple lines occurred within the same round.
+
+## Data Source
+
+Data came from gameplay sessions of *Marvel Rivals* on PC, collected between November 24 and December 15, 2026. With instructor permission, a few friends also played and recorded match dialogue, uploading those captures to a group chat created for this research. Non-conversational items that share the chat box were excluded, such as automated pings sent by pressing a button to notify the team and custom emote pings, as these serve purely mechanical or decorative gameplay functions rather than player-authored conversation. Voice-chat entries were logged as concise gist records rather than verbatim transcripts when audio was captured, preserving the speaker's intent and channel without overstating acoustic precision.
+
+## Sample
+
+The final analytic sample consisted of 165 coded messages drawn through convenience sampling across *Marvel Rivals* PC gameplay sessions between November 24 and December 15, 2026, combining the researcher's own captures with dialogue uploaded by friends to the research group chat. Because individual matches were not logged with a dedicated match ID, match boundaries were approximated by grouping screenshots uploaded immediately after each match concluded; based on these post-match upload timestamps, the 165 messages spanned approximately 22 to 23 matches. An initial pilot set of 20 messages from 3 matches was coded first to test and refine the codebook before coding the full dataset. Relying on convenience sampling and opportunistic group uploads means quiet or non-reporting lobbies—and matches where no one chose to save screenshots—are naturally underrepresented.
+
+## The Codebook
+
+The codebook was developed by observing existing online-gaming toxicity and creating refined categories after conducting a pilot set of 20 messages. Key variables in the dataset included `hostility_label` (categorizing messages into *Neutral / Positive / Genuine Sportsmanship*, *Sarcasm / Toxic Banter*, *Direct Insult / Hostility*, and *Skill / Performance Critique*), `hostility_code` (measuring the level of the message on a 0–3 scale), `channel` (who could see a message or hear someone's voice activity), and `source_modality` (indicating whether the message occurred in voice chat or text chat). Multi-element messages were assigned a single primary code using the most severe applicable category, and borderline banter was evaluated against surrounding match context. The full codebook is in Appendix A.
+
+## Cases That Did Not Fit
+
+No messages failed to fit into the coding scheme; every captured communication event was assigned to one of the four defined hostility categories. Non-conversational items such as button pings and emotes were excluded prior to coding, and although ego-related remarks were noted in some qualitative memos during review, they did not alter category placement, `hostility_code` assignments, or the underlying analysis code. Keeping posturing and 1v1 bravado in qualitative memos avoided inflating the numeric scale for rivalry that still fell short of direct insults or targeted gameplay blame.
+
+## Preparing the Data
+
+After export, the raw captures were transcribed or logged, checked for missing fields, standardized for label spelling and column names, and saved as `marvel-rivals-coded.csv` (165 rows). Channel labels and modality tags were harmonized before analysis so the R pipeline could cross-tabulate `channel` against `hostility_code` without duplicate factor levels or silent `NA` drops.
+
+## Reliability
+
+Intra-coder reliability was not measured with a second coding pass; the 20-message pilot was coded once to test and refine the codebook, and no re-code was completed. One person coded everything, so consistency over time was not formally verified and may reflect single-coder drift or bias—particularly along the boundary between benign sportsmanship, dry sarcasm, and performance critique.

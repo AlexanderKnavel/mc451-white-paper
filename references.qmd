@@ -1,0 +1,25 @@
+# References {.unnumbered}
+
+Beres, N. A., Frommel, J., Reid, E., Mandryk, R. L., & Klarkowski, M. (2021). Don't you know that you're toxic: Normalization of toxicity in online gaming. *Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems*, 1–15. https://doi.org/10.1145/3411764.3445157
+
+Canossa, A., Salimov, D., Azadvar, A., Harteveld, C., & Yannakakis, G. (2021). For honor, for toxicity: Detecting toxic behavior through gameplay. *Proceedings of the ACM on Human-Computer Interaction*, *5*(CHI PLAY), Article 286. https://doi.org/10.1145/3474680
+
+Frommel, J., & Mandryk, R. L. (2024). Toxicity in online games: The prevalence and efficacy of coping strategies. *Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems*, Article 959, 1–12. https://doi.org/10.1145/3613904.3642523
+
+Liu, Y., & Agur, C. (2022). "After all, they don't know me": Exploring the psychological mechanisms of toxic behavior in online games. Games and Culture, 18(5). https://doi.org/10.1177/15554120221115397
+
+Monge, C. K., & O’Brien, T. C. (2022). Effects of individual toxic behavior on team performance in *League of Legends*. *Media Psychology*, *25*(1), 82–105. https://doi.org/10.1080/15213269.2020.1868322
+
+Neto, J. A., Yokoyama, K. M., & Becker, K. (2017, August). Studying toxic behavior influence and player chat in an online video game. In *Proceedings of the International Conference on Web Intelligence* (pp. 26–33). https://doi.org/10.1145/3106426.3106452
+
+Qian, T. Y., Sonkeng, K., & Luo, L. (2024). Exploring the dark side of esports online spectatorship: Passion as a mediator and collective narcissism as a moderator. *Communication and Sport*, *12*(3), 419–442. https://doi.org/10.1177/21674795231164305
+
+Rohmann, E., Marie Winkler, S., Ozimek, P., & Bierhoff, H.-W. (2024). Are narcissists trolls? A cross-sectional study about aggression, trolling behavior, narcissism, and the moderating role of self-esteem. *Telematics and Informatics*, *90*, Article 102122. https://doi.org/10.1016/j.tele.2024.102122
+
+Yang, Z., Grenon-Godbout, N., & Rabbany, R. (2024). Game on, hate off: A study of toxicity in online multiplayer environments. *ACM Games: Research and Practice*, *2*(2), Article 14, 1–13. https://doi.org/10.1145/3675805
+
+Zhang, Z., Moradzadeh, S., Woan, A., & Kou, Y. (2024). Toxicity by game design: How players perceive the influence of game design on toxicity. *Proceedings of the ACM on Human-Computer Interaction*, *8*(CHI PLAY), Article 345, 1–31. https://doi.org/10.1145/3677110
+
+Zsila, Á., Orosz, G., & Demetrovics, Z. (2026). Reducing toxic behaviors in the gaming community: A social-psychological intervention with lasting effects. *Computers in Human Behavior*, *176*, Article 108827. https://doi.org/10.1016/j.chb.2025.108827
+
+Zsila, Á., Shabahang, R., Aruguete, M. S., & Orosz, G. (2022). Toxic behaviors in online multiplayer games: Prevalence, perception, risk factors of victimization, and psychological consequences. *Aggressive Behavior*, *48*(3), 356–364. https://doi.org/10.1002/ab.22023

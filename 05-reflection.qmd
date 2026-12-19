@@ -1,0 +1,19 @@
+# Reflection {.unnumbered}
+
+<!--
+WHAT GOES HERE (Reflection row, 15 points)
+
+One paragraph, outside IMRaD, that names all four:
+- what proved harder than you expected,
+- where a coding rule was unclear once you used it,
+- what your data could not answer,
+- what a second attempt would change.
+It is graded on candor and precision, not on whether the study went well.
+-->
+## Reflection
+
+Working on this project pushed me to connect hands-on empirical data collection—capturing *Marvel Rivals* match screenshots and voice clips, building a consistent coding scheme, and running a chi-square test across Match, Team, and Voice channels—with twelve peer-reviewed studies on online gaming toxicity. Pairing my own dataset with existing scholarship fundamentally shaped how I interpreted the patterns in front of me.
+
+Rather than treating the non-significant channel difference ($\chi^2 = 10.6$, simulated $p = 0.0942$, Cramér's $V = 0.18$) and the 75.2% non-hostile baseline as simple, surface-level results, the literature provided a framework to explain *why* those patterns looked the way they did. Seeing that sarcastic banter ($n = 29$, 17.6%) appeared far more often than overt insults ($n = 6$, 3.6%) took on new meaning alongside Beres et al.'s (2021) work on the normalization of toxicity and Liu and Agur's (2022) application of online disinhibition theory. Similarly, pairing my manual coding limits with studies on automated detection (Canossa et al., 2021; Yang et al., 2024), game design factors (Zhang et al., 2024), and player coping (Frommel & Mandryk, 2024) helped bridge the gap between a single-coder undergraduate dataset and the broader conversation around moderating competitive multiplayer spaces.
+
+Practically, balancing both the data and the literature forced me to tighten the structure and discipline of my writing. I learned to separate what belongs in an introduction versus a discussion, verify publication metadata, and make sure every single citation in the reference list actually did work in the body text. The result feels like a complete IMRaD white paper rather than just a standalone data summary—and it leaves a clear blueprint for what I would do differently next time, especially recruiting a second coder to test those ambiguous banter boundaries and capturing more balanced voice-chat data.

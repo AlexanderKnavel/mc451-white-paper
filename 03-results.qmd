@@ -1,0 +1,94 @@
+# Results
+
+```{r}
+#| label: setup
+#| include: false
+library(tidyverse)
+library(v2v)
+
+coded_data <- read_csv("white-paper/marvel-rivals-coded.csv", show_col_types = FALSE)
+```
+
+## Descriptive Statistics
+
+Across the 165 coded messages (approximately 22 to 23 matches), most messages were non-hostile: 124 (75.2%) were coded as *Neutral / Positive / Genuine Sportsmanship* (code 0), 29 (17.6%) as *Sarcasm / Toxic Banter* (code 3), 6 (3.6%) as *Direct Insult / Hostility* (code 1), and 6 (3.6%) as *Skill / Performance Critique* (code 2). Hostility severity was right-skewed (*M* = 0.64, *SD* = 1.17, median = 0). By channel, 120 messages (72.7%) came from Match chat, 39 (23.6%) from Team chat, and 6 (3.6%) from Voice; by source modality, 159 (96.4%) were Text Chat and 6 (3.6%) were Voice (Gist). See @tbl-hostility for the label counts.
+
+```{r}
+#| label: tbl-hostility
+#| tbl-cap: "Counts of coded hostility labels across 165 Marvel Rivals messages."
+
+coded_data |>
+  count(hostility_label, sort = TRUE) |>
+  knitr::kable()
+```
+
+## Figures
+
+```{r}
+#| label: fig-codes
+#| fig-cap: "Share of messages carrying each hostility code."
+#| fig-alt: "Bar chart of hostility code shares across 165 messages; code 0 is highest at 75.2%, followed by code 3 at 17.6%, and codes 1 and 2 at 3.6% each."
+
+coded_data |>
+  count(hostility_code) |>
+  mutate(prop = n / sum(n),
+         hostility_code = factor(hostility_code)) |>
+  ggplot(aes(x = hostility_code, y = prop)) +
+  geom_col() +
+  scale_y_continuous(labels = scales::percent_format()) +
+  labs(x = "Hostility Code", y = "Share of Messages") +
+  theme_minimal()
+```
+
+@fig-codes shows that code 0 accounts for the clear majority of messages (75.2%), while code 3 is the most common non-neutral code (17.6%).
+
+```{r}
+#| label: fig-channel-modality
+#| fig-cap: "Message counts across channel and source modality."
+#| fig-alt: "Bar chart comparing message counts across Match, Team, and Voice channels, split by Text Chat and Voice (Gist) modality."
+
+coded_data |>
+  count(channel, source_modality) |>
+  ggplot(aes(x = channel, y = n, fill = source_modality)) +
+  geom_col() +
+  labs(x = "Channel", y = "Messages", fill = "Source Modality") +
+  theme_minimal()
+```
+
+@fig-channel-modality shows that text-based Match and Team chats make up almost the entire dataset, whereas Voice messages correspond to the 6 Voice (Gist) entries.
+
+## The Test
+
+```{r}
+#| label: tbl-test-channel
+#| tbl-cap: "Chi-square test of independence between channel and hostility code."
+
+tab_channel <- table(coded_data$channel, coded_data$hostility_code)
+set.seed(451)
+chi_res <- chisq.test(tab_channel, simulate.p.value = TRUE, B = 5000)
+
+n_total <- sum(tab_channel)
+k_min <- min(nrow(tab_channel) - 1, ncol(tab_channel) - 1)
+cramers_v <- sqrt(as.numeric(chi_res$statistic) / (n_total * k_min))
+
+tibble(
+  statistic = round(as.numeric(chi_res$statistic), 2),
+  p_value = round(chi_res$p.value, 4),
+  cramers_v = round(cramers_v, 2),
+  note = "Simulated p-value (5,000 draws) due to sparse expected cells"
+) |>
+  knitr::kable()
+```
+
+A Pearson chi-square test with simulated *p*-values (5,000 replicates, given sparse expected counts across Voice and non-zero codes) found no statistically significant association between channel and hostility code, $\chi^2 = 10.6$, simulated $p = 0.0942$, Cramér's $V = 0.18$ (@tbl-test-channel).
+
+## Qualitative Themes
+
+**Theme 1: Ambiguous Sarcasm and Competitive Banter**
+Most non-neutral messages leaned toward dry irony, mock praise, or post-fight quips rather than overt slurs. In practice, that ambiguity creates a gray zone where rivalry and toxicity overlap, especially in public chat where tone cues are stripped away. For example, "gg everyone but cyclops" (Match, code 3) repurposes a standard sportsmanship sign-off into targeted banter, whereas "gg good game :)" (Match, code 0) reflects genuine goodwill.
+
+**Theme 2: Role Blame and Performance Friction**
+When rounds turned unfavorable, frustration typically focused on team positioning, roles, or match flow rather than personal identity attacks. Teammate critiques in Team chat—such as `"i wanna know why we were so pushed up knowing there was one healer"` (Team, code 2) and `"venom just absolutely be backlining us the whole match"` (Team, code 2)—framed annoyance around mechanics and strategy. In public Match chat, similar performance critiques turned more dismissive, such as `"eyes closed the whole time"` (Match, code 2).
+
+**Theme 3: Public Posturing and Ego Dynamics**
+One recurrent contextual pattern in the coding memos was "ego"—posturing around individual skill and 1v1 matchups in public Match chat rather than quiet coordination. One extended Match exchange included repeated ego-protective challenges and excuses, such as `"u wont press me without healers tho"` and `"i woulda 100% taken those 1s"` (Match, code 3), alongside lighter boastful lines like `"hulk show u what REAL FIST look like"` (Match, code 3). Treating ego as qualitative memo context rather than an extra numeric code kept the hostility scale parsimonious while explaining why bursts of banter clustered in Match chat.

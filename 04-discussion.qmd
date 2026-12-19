@@ -1,0 +1,38 @@
+# Discussion
+
+## Answering the Question
+
+In-game communication in *Marvel Rivals* is predominantly non-hostile or benignly competitive, and its distribution does not differ significantly across communication channels ($\chi^2 = 10.6$, simulated $p = 0.0942$, Cramér's $V = 0.18$). Social exchange and deindividuation logic loosely fit the descriptive direction—public Match chat carried the most posturing and sarcastic banter, while Team chat leaned more toward role blame—but the observed counts do not support a strong channel effect or any causal claim about voice-channel toggles.
+
+## Significance and Size
+
+The Pearson chi-square test with simulated *p*-values (5,000 replicates) was not statistically significant at $\alpha = 0.05$ ($\chi^2 = 10.6$, simulated $p = 0.0942$). Even if it had been, Cramér's $V = 0.18$ reflects a small-to-moderate association at best, and sparse cells ($n = 6$ each for direct insult/hostility, performance critique, and voice entries) keep the inference cautious. In practical terms, the standout pattern is distributional: *Sarcasm / Toxic Banter* ($n = 29$, 17.6%) appeared far more often than overt *Direct Insult / Hostility* ($n = 6$, 3.6%).
+
+## Connections to Prior Research
+
+Placing these observed chat patterns alongside prior research helps clarify why low-grade friction persists, how players manage it, and where automated moderation falls short.
+
+### Normalization and Borderline Hostility
+
+Understanding why low-grade hostility persists in competitive play requires examining how players interpret and tolerate borderline interactions. Research on the normalization of toxicity indicates that players who report higher tendencies toward conduct reconstrual, distorting consequences, dehumanization, and toxic online disinhibition perceive online game interactions as less toxic (Beres et al., 2021). Thematic analysis of willingness to report further shows that players frequently abstain from reporting toxic content because they treat it as acceptable, typical of games, mere banter, or not their concern—attitudes that reinforce a cyclical normalization of toxicity (Beres et al., 2021). In the present *Marvel Rivals* sample, direct insults were rare (3.6%, $n = 6$), whereas sarcasm and toxic banter accounted for 17.6% ($n = 29$) of all coded messages. Because players often dismiss banter as harmless, encouraging consistent reporting of repeat hostile teasing may help interrupt that normalization cycle before ambiguous trash talk becomes the default baseline.
+
+### Psychological Impact and Coping
+
+Players who are frequently exposed to toxic behavior in online games may experience rumination, which involves repeatedly thinking about negative experiences. Research suggests that players who are less exposed to these negative behaviors tend to ruminate less and develop more adaptive responses to toxicity. They also demonstrate fewer maladaptive reactions to toxic interactions (Zsila et al., 2026). Games like *Marvel Rivals*, which can have toxic player interactions, may expose players to these negative experiences and potentially affect their psychological well-being.
+
+Beyond moderation and reporting, players rely on personal and interface-level strategies to manage disruptive behavior during matches. Frommel and Mandryk (2024) developed a framework of game-based coping strategies and surveyed players ($n = 85$) on how they respond to toxicity, noting that game designers and researchers still lack clear guidance on how to support effective coping directly inside games. In a fast-paced hero shooter like *Marvel Rivals*, where 75.2% ($n = 124$) of coded exchanges were non-hostile yet friction still surfaced in the remaining quarter of messages, pairing reactive reporting systems with accessible in-game coping tools—such as streamlined mute controls, communication filters, and clear feedback options—can help players mitigate the harm caused by negative interactions without leaving the match.
+
+### Automated Detection and Scale
+
+The challenge of tracking subtle hostility in live lobbies is underscored by recent computational research on multiplayer chat. Analyzing eight months of chat data from two Ubisoft titles, Yang et al. (2024) leveraged small language models to detect toxic and harmful speech, achieving an average precision of 0.95 while mapping broader patterns and trends in player toxicity. Paired with the present study's manual coding—which produced a non-significant channel difference ($\chi^2 = 10.6$, $p = 0.0942$, $V = 0.18$) across 165 *Marvel Rivals* messages—these findings highlight the value of combining human contextual coding with scalable automated tools. Automated systems can monitor high-volume lobbies continuously, while qualitative human review remains essential for distinguishing benign competitive banter from harmful harassment.
+
+## Limits
+
+- **Single-coder design:** One coder classified all 165 messages, so borderline calls—especially separating dry banter from hostility or dismissive critique—reflect a single reading.
+- **Second-coder counterfactual:** A second coder would have tested edge cases where hero context, match state, or punctuation shifted tone, providing formal intercoder agreement checks before locking counts.
+- **Finding most at risk without a second coder:** The *Sarcasm / Toxic Banter* share (and the code 0 vs. code 3 boundary) is most vulnerable, since small shifts on ambiguous lines can move a 29-case category.
+- **Modality and sample skew:** Text captures dominated the dataset (96.4% across Match and Team) with only 6 Voice entries, limiting what can be said about spoken toxicity.
+
+## Conclusion
+
+The results of this study demonstrate that toxic behavior exists in online multiplayer games such as *Marvel Rivals*. Although completely eliminating toxicity may not be possible, there may be ways to minimize its occurrence and impact on players. Canossa et al. (2021) found that toxic players could be distinguished from other players by analyzing their in-game behaviors. Their research demonstrated that machine-learning models could identify toxic behavior with a high degree of accuracy. With the continued development of artificial intelligence (AI), similar techniques could potentially be used to recognize and flag toxic behavior in online games. However, further research is needed to determine the most effective detection methods and how they can be implemented responsibly. Since toxic interactions can negatively affect players' gaming experiences and psychological well-being, finding ways to identify and reduce these behaviors is important for creating healthier online gaming environments.
